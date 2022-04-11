@@ -24,6 +24,11 @@ The ChatText.sql is the table structure to save the massages beetwen useres. And
 
 3. Controllers
 
-The controllerChat must be added to the site controllers. The controller has x methods to perform the operations necessary for sending messages
+The controllerChat must be added to the site controllers. The controller has 4 methods to perform the operations necessary for sending messages
 
-newMsg - find the number of messages with noRead flag.
+* `newMsg` - Finds out how many messages have not yet been read (noRead=1)
+* `read($id)` - Mark a message with id as noRead=0 (indicate the you read a message)
+* `addMsg` - Add a new message.
+* `ListaMensagensTrocada`s - Show all messages sent or received by a user. The considered user is the one who is logged into the system
+
+
