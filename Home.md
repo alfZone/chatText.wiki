@@ -32,7 +32,28 @@ The controllerChat must be added to the site controllers. The controller has 4 m
 * `ListaMensagensTrocada`s - Show all messages sent or received by a user. The considered user is the one who is logged into the system
 
 
-4. Javascript functions
+### 4. Javascript functions
 
-A js file (chat.js) must be added to /js/code folder to provide funcions to do all the task needed tor the system.
+A js file (`chat.js`) must be added to `/js/code folder` to provide funcions to do all the task needed tor the system.
+
+
+### 5. Table admin
+
+An optional improvement is to create a script to manage the `TABLE `chatText` `. It can be done using the TableDB object (find more in the other projects I have)
+
+Add the TableDB class to the classes and add `chatManage.php` to the admin folder.
+
+
+### 6. Routes
+
+6 new routes musk be add to route.php file
+
+`//chat`
+`Route::get('/chat/manutencao', function(){  require _CAMINHO_ADMIN. "chatGerir.php";});`
+`Route::post('/chat/manutencao', function(){  require _CAMINHO_ADMIN. "chatGerir.php";});`
+`Route::get(['set' => '/chat/listaMensagens', 'as' => 'users.ListaMensagensTrocadas'], 'ControllerChat@ListaMensagensTrocadas');`
+`Route::post(['set' => '/chat/addMsg', 'as' => 'users.addMsg'], 'ControllerChat@addMsg');`
+`Route::get(['set' => '/chat/read/{id}', 'as' => 'users.read'], 'ControllerChat@read');`
+`Route::get(['set' => '/chat/news', 'as' => 'users.newsMsg'], 'ControllerChat@newsMsg');`
+
 
