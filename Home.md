@@ -21,3 +21,9 @@ The ChatText.sql is the table structure to save the massages beetwen useres. And
 > *   `msg` - Is the text of the message
 > *   `dateTime` - Is the current_timestamp() for the message
 > *   `noRead` - is a flag to control the read os the message for the destination
+
+3. Controllers
+
+The controllerChat must be added to the site controllers. The controller has x methods to perform the operations necessary for sending messages
+
+newMsg - find the number of messages with noRead flag.
