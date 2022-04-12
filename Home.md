@@ -21,7 +21,7 @@ WHERE idSender=:idS or idDestination=:idS
 ORDER BY chatText.dateTime DESC
 
 
-In bold we present the users table and the name, photo and id attributes. It is necessary to customize for your case.
+In bold we present the users table (tableUsers) and the name, photo and id attributes. It is necessary to customize for your case.
 
 ### 2. Database
 
