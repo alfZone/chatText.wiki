@@ -82,7 +82,6 @@ We presente a sample HTML file (index.html) that can be adapet to you template s
 a. Prepare the send new message space (we don't need a HTML form for that).
 
 `            <div class="card-footer">`
-
               `<div class="form-group">`
                 `<label>Destinatário</label>`
                 `<select class="form-control select2" style="width: 100%;" id="chatTxtDest">`
