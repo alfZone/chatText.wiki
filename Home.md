@@ -12,7 +12,7 @@ The four class ChatText, LayerDB, Database, Users and Authentication should be c
 
 **The LayerDB, Database, User and Authentication classes may already exist in your project. Be careful if you decide to change them. Make a backup of that first.**
 
-The ChartText class has an SQL statement that relates the tables: chatText and table Users (tableUsers).
+**a.** The ChartText class has an SQL statement that relates the tables: chatText and table Users (tableUsers).
 
 SELECT idSender, idDestination, msg, s.**name** as sender, s.**photo** as senderFoto, d.**name** as destination, d.**photo** as destinationFoto, chatText.dateTime, :idS as idLog, noRead , chatText.id
 FROM chatText INNER JOIN **tableUsers** as s on s.**id**=chatText.idSender 
@@ -22,7 +22,7 @@ ORDER BY chatText.dateTime DESC
 
 In bold we present the users table (tableUsers) and the name, photo and id attributes. It is necessary to customize for your case.
 
-The Users class must have a mysql statement to display a list of valid users for the site
+**b.** The Users class must have a mysql statement to display a list of valid users for the site
 
 "listOfUsers" => 'SELECT id, name FROM **tableUsers** WHERE block=0 order by name'
 
