@@ -24,7 +24,7 @@ In bold we present the users table (tableUsers) and the name, photo and id attri
 
 The Users class must have a mysql statement to display a list of valid users for the site
 
-`"listOfUsers" => 'SELECT id, name FROM **tableUsers** WHERE block=0 order by name'`
+"listOfUsers" => 'SELECT id, name FROM **tableUsers** WHERE block=0 order by name'
 
 ### 2. Database
 
