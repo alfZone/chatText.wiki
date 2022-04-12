@@ -1,0 +1,5 @@
+# Methods not implement on Authentication Class
+
+`Fatal error: Uncaught Error: Call to undefined method classes\authentication\Authentication::getIdUser() in /var/www/html/galeriaview/adm/chatGerir.php:13 Stack trace: #0 /var/www/html/galeriaview/routes/routes.php(105): require() #1 [internal function]: {closure}() #2 /var/www/html/galeriaview/src/Dispacher.php(11): call_user_func_array(Object(Closure), Array) #3 /var/www/html/galeriaview/src/Router.php(44): src\Dispacher->dispach(Array, Array, 'app\\') #4 /var/www/html/galeriaview/src/Router.php(56): src\Router->dispach(Object(stdClass), Array) #5 /var/www/html/galeriaview/src/Route.php(40): src\Router->resolve(Object(src\Request)) #6 /var/www/html/galeriaview/src/helpers/helper_routes.php(16): src\Route::resolve(Object(src\Request)) #7 /var/www/html/galeriaview/public/index.php(22): resolve() #8 {main} thrown in /var/www/html/galeriaview/adm/chatGerir.php on line 13`
+
+The Authentication class does not have the `getIdUser `method and must be implemented. We must save the key of the users table in a `SESSION` variable.
