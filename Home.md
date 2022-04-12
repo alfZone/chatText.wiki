@@ -30,7 +30,7 @@ If name is't the name of the field for users name mask as name for more compatab
 
 for exemple:
 
-"listOfUsers" => 'SELECT id, **nameOfUser as name **FROM tableUsers WHERE block=0 order by nameOfUser '
+"listOfUsers" => 'SELECT id, **nameOfUser as name** FROM tableUsers WHERE block=0 order by nameOfUser '
 
 ### 2. Database
 
