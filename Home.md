@@ -81,7 +81,6 @@ We presente a sample HTML file (index.html) that can be adapet to you template s
 
 a. Prepare the send new message space (we don't need a HTML form for that).
 
-`<div class="card-footer">`
 
               `<div class="card-footer">`
 
@@ -112,3 +111,15 @@ a. Prepare the send new message space (we don't need a HTML form for that).
             `</div>`
 
 we need a select to choose the destination (id="chatTxtDest"), a input for type the text (id="chatTxtMsg") and a button to send de message.
+
+**b. To fill up the combobox (select)**
+
+`<script src="https://www.esmonserrate.org//js/code/chat.js"></script>`
+
+  `<script>`
+    `renderDestinatarios();`
+    `renderChat();`
+    `setInterval(renderChatNews, 2000);`
+  `</script>`
+
+You need to include de chat.js and run `renderDestinatarios() ` to fill up the select
