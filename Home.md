@@ -83,7 +83,9 @@ a. Prepare the send new message space (we don't need a HTML form for that).
 
 `<div class="card-footer">`
 
-              `<div class="card-footer">``<div class="form-group">`
+              `<div class="card-footer">`
+
+               `<div class="form-group">`
 
                 `<label>Destinatário</label>`
 
