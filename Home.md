@@ -74,3 +74,28 @@ shoud be adapte to your system.
 
 
 The constant `_CAMINHO_ADMIN` may not exist and must be adapted to your system, according to the folder where you place `chatGerir.php`.
+
+### 7. The HTML file
+
+We presente a sample HTML file (index.html) that can be adapet to you template system.
+
+a. Prepare the send new message space (we don't need a HTML form for that).
+
+`            <div class="card-footer">`
+
+              `<div class="form-group">`
+                `<label>Destinatário</label>`
+                `<select class="form-control select2" style="width: 100%;" id="chatTxtDest">`
+                        `<option value=-1>... Seleciona um destinatário</option>`
+                      `</select>`
+              `</div>`
+              `<div class="input-group">`
+                `<input type="text" id="chatTxtMsg" placeholder="Escreva a mensagem ..." class="form-control">`
+                `<span class="input-group-append">`
+                      `<button type="button" class="btn btn-primary" onClick="addMsg()">Enviar</button>`
+                    `</span>`
+              `</div>`
+
+            `</div>`
+
+we need a select to choose the destination (id="chatTxtDest"), a input for type the text (id="chatTxtMsg") and a button to send de message.
