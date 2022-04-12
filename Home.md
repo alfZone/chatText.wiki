@@ -26,6 +26,12 @@ The Users class must have a mysql statement to display a list of valid users for
 
 "listOfUsers" => 'SELECT id, name FROM **tableUsers** WHERE block=0 order by name'
 
+If name is't the name of the field for users name mask as name for more compatability 
+
+for exemple:
+
+"listOfUsers" => 'SELECT id, **nameOfUser as name **FROM tableUsers WHERE block=0 order by nameOfUser '
+
 ### 2. Database
 
 The ChatText.sql is the table structure to save the massages beetwen useres. And should be add to your data base.
