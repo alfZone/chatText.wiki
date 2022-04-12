@@ -47,6 +47,14 @@ Add the TableDB class to the classes and add `chatManage.php` to the admin folde
 
 The directive `$tabela->setTemplate(_CAMINHO_TEMPLATE_ADMIN . "tables.html");` should point to the HTML template for tables (See `tableDB `for more details)
 
+The lines
+
+`$tabela->setCampoLista("idSender",1,"SELECT `id`,`name` FROM `jos_users` order by `name`");`
+
+`$tabela->setCampoLista("idDestination",1,"SELECT `id`,`name` FROM `jos_users` order by `name`");`
+
+shoud be adapte to your system. 
+
 ### 6. Routes
 
 6 new routes musk be add to route.php file
