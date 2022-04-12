@@ -4,11 +4,13 @@
 
 ### 1. Classes
 
-The four class ChatText, LayerDB, Database, Authentication should be copy to your web site. the namespace and use path should also be redefine acording to your foldes.
+The four class ChatText, LayerDB, Database and Authentication should be copy to your web site. The namespace and use path should also be redefine acording to your foldes.
 
 `namespace classes\chat;`
 
 `use classes\db\LayerDB;`
+
+**The LayerDB, Database and Authentication classes may already exist in your project. Be careful if you decide to change them. Make a backup of that first.**
 
 ### 2. Database
 
