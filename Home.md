@@ -45,6 +45,7 @@ An optional improvement is to create a script to manage the `TABLE `chatText` `.
 
 Add the TableDB class to the classes and add `chatManage.php` to the admin folder.
 
+The directive `$tabela->setTemplate(_CAMINHO_TEMPLATE_ADMIN . "tables.html");` should point to the HTML template for tables (See `tableDB `for more details)
 
 ### 6. Routes
 
