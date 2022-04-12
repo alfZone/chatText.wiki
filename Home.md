@@ -57,6 +57,7 @@ To ensure a list of users with access to the site, a method also needs to be add
 
   public function listOfUsers(){
 
+       public function listOfUsers(){
          $pedidos=new Users("listOfUsers"); 
 	 echo $pedidos->webService();
 
