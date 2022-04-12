@@ -55,12 +55,12 @@ The controllerChat must be added to the site controllers. The controller has 4 m
 
 To ensure a list of users with access to the site, a method also needs to be added to `ControllerUser.php`
 
-  `public function listOfUsers(){
+  public function listOfUsers(){
 
          $pedidos=new Users("listOfUsers"); 
 	 echo $pedidos->webService();
 
-	}`
+	}
 
 
 
