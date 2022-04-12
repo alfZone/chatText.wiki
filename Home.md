@@ -12,6 +12,16 @@ The four class ChatText, LayerDB, Database and Authentication should be copy to 
 
 **The LayerDB, Database and Authentication classes may already exist in your project. Be careful if you decide to change them. Make a backup of that first.**
 
+The Chart Text class has an SQL statement that relates the tables: chatText and table Users (tableUsers).
+
+`SELECT `idSender`, `idDestination`,`msg`, s.**name **as sender, s.**foto **as senderFoto, d.`name `as destination, d.**foto** as destinationFoto, chatText.dateTime, :idS as idLog, noRead , chatText.id   `
+`FROM `chatText` INNER JOIN **tableUsers** as s on s.**id**=chatText.idSender  `
+                `inner join **tableUsers** as d on d.**id**=chatText.idDestination `
+                `WHERE `idSender`=:idS or `idDestination`=:idS `
+                `ORDER BY chatText.dateTime DESC`
+
+In bold we present the users table and the name and id attributes. It is necessary to customize for your case.
+
 ### 2. Database
 
 The ChatText.sql is the table structure to save the massages beetwen useres. And should be add to your data base.
