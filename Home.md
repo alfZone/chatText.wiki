@@ -68,7 +68,10 @@ shoud be adapte to your system.
 
 ### 6. Routes
 
-6 new routes musk be add to route.php file
+7 new routes musk be add to route.php file
+
+`//Users  `
+`Route::get(['set' => '/users/lista', 'as' => 'users.listOfUsers'], 'ControllerUser@listOfUsers');`
 
 `//chat`
 `Route::get('/chat/manutencao', function(){  require _CAMINHO_ADMIN. "chatGerir.php";});`
