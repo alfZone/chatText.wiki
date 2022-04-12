@@ -4,15 +4,15 @@
 
 ### 1. Classes
 
-The four class ChatText, LayerDB, Database and Authentication should be copy to your web site. The namespace and use path should also be redefine acording to your foldes.
+The four class ChatText, LayerDB, Database, Users and Authentication should be copy to your web site. The namespace and use path should also be redefine acording to your foldes.
 
 `namespace classes\chat;`
 
 `use classes\db\LayerDB;`
 
-**The LayerDB, Database and Authentication classes may already exist in your project. Be careful if you decide to change them. Make a backup of that first.**
+**The LayerDB, Database, User and Authentication classes may already exist in your project. Be careful if you decide to change them. Make a backup of that first.**
 
-The Chart Text class has an SQL statement that relates the tables: chatText and table Users (tableUsers).
+The ChartText class has an SQL statement that relates the tables: chatText and table Users (tableUsers).
 
 SELECT idSender, idDestination, msg, s.**name** as sender, s.**photo** as senderFoto, d.**name** as destination, d.**photo** as destinationFoto, chatText.dateTime, :idS as idLog, noRead , chatText.id
 FROM chatText INNER JOIN **tableUsers** as s on s.**id**=chatText.idSender 
@@ -20,8 +20,11 @@ FROM chatText INNER JOIN **tableUsers** as s on s.**id**=chatText.idSender
 WHERE idSender=:idS or idDestination=:idS 
 ORDER BY chatText.dateTime DESC
 
-
 In bold we present the users table (tableUsers) and the name, photo and id attributes. It is necessary to customize for your case.
+
+The Users class must have a mysql statement to display a list of valid users for the site
+
+`"listOfUsers" => 'SELECT id, name FROM **tableUsers** WHERE block=0 order by name'`
 
 ### 2. Database
 
@@ -43,6 +46,16 @@ The controllerChat must be added to the site controllers. The controller has 4 m
 * `read($id)` - Mark a message with id as noRead=0 (indicate the you read a message)
 * `addMsg` - Add a new message.
 * `ListaMensagensTrocada`s - Show all messages sent or received by a user. The considered user is the one who is logged into the system
+
+To ensure a list of users with access to the site, a method also needs to be added to `ControllerUser.php`
+
+`  public function listOfUsers(){`
+
+         `$pedidos=new Users("listOfUsers"); `
+	 `echo $pedidos->webService();`
+
+	`}`
+
 
 
 ### 4. Javascript functions
