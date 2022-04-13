@@ -155,9 +155,17 @@ we need a select to choose the destination (id="chatTxtDest"), a input for type 
 
 You need to include de chat.js and run `renderDestinatarios() ` to fill up the select
 
-c. Indicate an HTML element to be the message body
+**c. Indicate an HTML element to be the message body**
 
 The HTML element that will be replaced by existing messages in the database must be named to `id="chatTxt"`
 
 The HTML format of a message is configured in renderChat in chat.js
 May have a different format if a message is sent to you or received.
+
+**d. Number of new messages**
+
+There must be an HTML element (id="chatTxtNewMsg") to display the number of new messages we have. If you don't want to have this information, you must hide in chat.js in renderChat the line 
+
+`document.getElementById("chatTxtNewMsg").innerHTML = msgForRead`
+
+
