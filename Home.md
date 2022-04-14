@@ -46,12 +46,13 @@ The ChatText.sql is the table structure to save the massages beetwen useres. And
 
 ### 3. Controllers
 
-The controllerChat must be added to the site controllers. The controller has 4 methods to perform the operations necessary for sending messages
+The controllerChat must be added to the site controllers. The controller has 5 methods to perform the operations necessary for sending messages
 
 * `newMsg` - Finds out how many messages have not yet been read (noRead=1)
 * `read($id)` - Mark a message with id as noRead=0 (indicate the you read a message)
 * `addMsg` - Add a new message.
-* `ListaMensagensTrocada`s - Show all messages sent or received by a user. The considered user is the one who is logged into the system
+* `ListaMensagensTrocadas` - Show all messages sent or received by a user. The considered user is the one who is logged into the system
+* `LastMessageToRead` - Show the last message to read
 
 To ensure a list of users with access to the site, a method also needs to be added to `ControllerUser.php`
 
@@ -73,13 +74,13 @@ An optional improvement is to create a script to manage the `TABLE `chatText` `.
 
 Add the TableDB class to the classes and add `chatManage.php` to the admin folder.
 
-The directive `$tabela->setTemplate(_CAMINHO_TEMPLATE_ADMIN . "tables.html");` should point to the HTML template for tables (See `tableDB `for more details)
+The directive `$table->setTemplate(_CAMINHO_TEMPLATE_ADMIN . "tables.html");` should point to the HTML template for tables (See `tableDB `for more details)
 
 The lines
 
-`$tabela->setCampoLista("idSender",1,"SELECT `id`,`name` FROM `jos_users` order by `name`");`
+`$table->setFieldList("idSender",1,"SELECT `id`,`name` FROM `jos_users` order by `name`");`
 
-`$tabela->setCampoLista("idDestination",1,"SELECT `id`,`name` FROM `jos_users` order by `name`");`
+`$table->setFieldList("idDestination",1,"SELECT `id`,`name` FROM `jos_users` order by `name`");`
 
 shoud be adapte to your system. 
 
@@ -102,6 +103,8 @@ shoud be adapte to your system.
 `Route::get(['set' => '/chat/read/{id}', 'as' => 'users.read'], 'ControllerChat@read');`
 
 `Route::get(['set' => '/chat/news', 'as' => 'users.newsMsg'], 'ControllerChat@newsMsg');`
+
+`Route::get(['set' => '/chat/lastMessageToRead', 'as' => 'users.LastMessageToRead'], 'ControllerChat@LastMessageToRead');` 
 
 
 The constant `_CAMINHO_ADMIN` may not exist and must be adapted to your system, according to the folder where you place `chatGerir.php`.
@@ -169,3 +172,8 @@ There must be an HTML element (id="chatTxtNewMsg") to display the number of new 
 `document.getElementById("chatTxtNewMsg").innerHTML = msgForRead`
 
 
+**e. Present the last message
+
+If you want to show the last message received and not yet read, you need to create an HTML element with id="chatLastTxt".
+Then format the HTML to renderLastMessageToRead in the chat.js script
+And finally add renderLastMessageToRead() to index.html
