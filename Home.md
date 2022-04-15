@@ -172,7 +172,7 @@ There must be an HTML element (id="chatTxtNewMsg") to display the number of new 
 `document.getElementById("chatTxtNewMsg").innerHTML = msgForRead`
 
 
-**e. Present the last message
+**e. Present the last message**
 
 If you want to show the last message received and not yet read, you need to create an HTML element with id="chatLastTxt".
 Then format the HTML to renderLastMessageToRead in the chat.js script
