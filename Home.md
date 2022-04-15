@@ -98,7 +98,7 @@ shoud be adapte to your system.
 
 `Route::get(['set' => '/chat/listaMensagens', 'as' => 'users.ListaMensagensTrocadas'], 'ControllerChat@ListaMensagensTrocadas');`
 
-`Route::post(['set' => '/chat/addMsg', 'as' => 'users.addMsg'], 'ControllerChat@addMsg');`
+`Route::get(['set' => '/chat/addMsg', 'as' => 'users.addMsg'], 'ControllerChat@addMsg');`
 
 `Route::get(['set' => '/chat/read/{id}', 'as' => 'users.read'], 'ControllerChat@read');`
 
